@@ -1,0 +1,32 @@
+# OS / file explorer
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Excel / Office lock files
+~$*.xlsx
+~$*.xlsm
+~$*.xls
+~$*.pptx
+~$*.docx
+
+# draw.io backups
+*.drawio.bkp
+*.drawio.tmp
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
