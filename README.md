@@ -14,41 +14,41 @@ CloudMS is a simple model of a platform where a customer can register, browse cl
 
 ## 🗺️ Diagrams at a glance
 
-> 🖼️ **Image note:** The original folder did not contain any PNG exports, so the pictures below are clearly labelled placeholders. Export each page from `diagrams/CloudMS_UML_DFD_Diagrams.drawio` into `images/` using the file name shown in the image's alt text, then replace the placeholder URL with `images/<file name>`.
+> 🖼️ **About these images:** All nine pictures below are real exports from `diagrams/CloudMS_UML_DFD_Diagrams.drawio`, matched against the nine diagram slides in `slides/CloudMS_UML_DFD_Slides.pptx`. No redrawing, simplifying or AI-generated graphics were used.
 
 ### 1. Use Case Diagram
 
-![Use Case diagram placeholder — add images/use-case.png](https://placehold.co/1200x640/eaf2ff/35507a?text=Use%20Case%20Diagram%0Aplaceholder)
+<img src="images/use-case.png" alt="Use Case Diagram showing CloudMS actors and use cases" width="100%">
 
 This is the "who can do what" map for CloudMS.  
 The stick figures are actors: Customer (split into Individual and Enterprise Customer), Cloud Administrator, Billing Officer, Support Engineer, Manager and the external Payment Gateway.  
-The ovals inside the big box are things the system can do, like Request Cloud Service or Pay Invoice.  
+The blue ovals are the main jobs, like Request Cloud Service; the yellow ones are supporting steps like Log In and Escalate Ticket.  
 Read a line from an actor to an oval to see who uses it: a customer requests a service, while the admin reviews and provisions it.  
-Dashed `include` arrows are steps that always happen, such as Log In; `extend` arrows are optional, such as Escalate Ticket.  
+Dashed `include` arrows are steps that always happen; `extend` arrows are optional extras.  
 
 ### 2. Activity Diagram — Service Request
 
-![Activity: Service Request placeholder — add images/activity-service-request.png](https://placehold.co/1200x640/fff7e6/8a5a00?text=Activity%3A%20Service%20Request%0Aplaceholder)
+<img src="images/activity-service-request.png" alt="Activity diagram for service request and provisioning" width="100%">
 
 This diagram follows one service request from start to finish.  
 The three swimlanes are Customer, System and Cloud Administrator, so each action sits with whoever does it.  
-Read it top to bottom: the arrows show the order, and the yellow diamonds are yes/no checks like "Data valid?" and "Approved?".  
+Start at the black dot and read down the arrows; the yellow diamonds are yes/no checks like "Data valid?" and "Approved?".  
 Example: a customer asks for a service, the admin checks the quota and approves it, then the system provisions it, creates a subscription and starts the billing cycle.  
 If the answer is "invalid" or "rejected", the flow goes back for a correction or ends with a rejection notice.  
 
 ### 3. Activity Diagram — Billing & Payment
 
-![Activity: Billing and Payment placeholder — add images/activity-billing-payment.png](https://placehold.co/1200x640/e6f7f1/1f6b52?text=Billing%20%26%20Payment%0Aplaceholder)
+<img src="images/activity-billing-payment.png" alt="Activity diagram for billing and payment" width="100%">
 
 This diagram shows how usage becomes an invoice and how the customer pays it.  
 The four swimlanes are Customer, Payment Gateway, System and Billing Officer.  
 Start where the system collects usage, calculates charges and sends an invoice; then follow the two yellow decisions "Paid by due date?" and "Payment successful?".  
 Example: the customer pays by card, the gateway confirms it, the system records the payment and sends a receipt, and the billing officer verifies the record.  
-The "no" paths show a retry with another method, a payment reminder and service suspension if the invoice stays unpaid.  
+The "no" paths loop back for another payment method, then lead to reminders and suspension if the invoice stays unpaid.  
 
 ### 4. Activity Diagram — Support Ticket
 
-![Activity: Support Ticket placeholder — add images/activity-support-ticket.png](https://placehold.co/1200x640/fdeaf1/7a1f5c?text=Support%20Ticket%0Aplaceholder)
+<img src="images/activity-support-ticket.png" alt="Activity diagram for support ticket handling" width="100%">
 
 This diagram shows what happens after a customer reports a problem.  
 The lanes are Customer, System and Support Engineer; the system creates the ticket and auto-assigns it by category.  
@@ -58,7 +58,7 @@ If the issue comes back, "Issue solved?" sends it to Reopen Ticket; if Tier 1 ca
 
 ### 5. Activity Diagram — Registration
 
-![Activity: Registration placeholder — add images/activity-registration.png](https://placehold.co/1200x640/f2e9ff/5c2d82?text=Registration%0Aplaceholder)
+<img src="images/activity-registration.png" alt="Activity diagram for customer registration and verification" width="100%">
 
 This diagram shows how a new customer account becomes active.  
 There are two lanes, Customer and System, so you can see what the person does and what the system checks.  
@@ -68,7 +68,7 @@ If the details are wrong, the customer corrects them; if the link is not used in
 
 ### 6. Class Diagram
 
-![Class Diagram placeholder — add images/class-diagram.png](https://placehold.co/1200x640/e8ecff/3730a3?text=Class%20Diagram%0Aplaceholder)
+<img src="images/class-diagram.png" alt="Class Diagram showing CloudMS classes, inheritance and relationships" width="100%">
 
 Each box is a class: the name is on top, the middle lists its data (attributes) and the bottom lists its actions (methods).  
 The hollow triangle arrows show inheritance: Customer, SupportEngineer, Administrator, BillingOfficer and Manager all inherit from the italic abstract class User, so they share login and profile actions.  
@@ -79,7 +79,7 @@ The hollow diamond means aggregation: ServiceCatalog lists ServicePlan, but a pl
 
 ### 7. DFD — Context Diagram
 
-![DFD Context placeholder — add images/dfd-context.png](https://placehold.co/1200x640/eef2f5/334155?text=DFD%20Context%0Aplaceholder)
+<img src="images/dfd-context.png" alt="DFD Context Diagram showing CloudMS as one process" width="100%">
 
 This is the big picture: the whole CloudMS system is drawn as one green process numbered 0.  
 The boxes around it are outside people or systems: Customer, Cloud Administrator, Support Engineer, Billing Officer, Payment Gateway and Manager.  
@@ -89,7 +89,7 @@ There are no data stores at this level on purpose — it only shows what crosses
 
 ### 8. DFD — Level 0
 
-![DFD Level 0 placeholder — add images/dfd-level-0.png](https://placehold.co/1200x640/eef2f5/334155?text=DFD%20Level%200%0Aplaceholder)
+<img src="images/dfd-level-0.png" alt="DFD Level 0 showing seven processes and five data stores" width="100%">
 
 This opens process 0 into seven main processes, numbered 1.0 to 7.0.  
 The open-ended boxes D1–D5 are data stores: Customer Accounts, Service Requests, Active Subscriptions, Invoices & Payments and Support Tickets.  
@@ -99,7 +99,7 @@ The outside entities are the same as in the Context Diagram, which is what "bala
 
 ### 9. DFD — Level 1 (Process 5.0)
 
-![DFD Level 1 placeholder — add images/dfd-level-1.png](https://placehold.co/1200x640/eef2f5/334155?text=DFD%20Level%201%0Aplaceholder)
+<img src="images/dfd-level-1.png" alt="DFD Level 1 decomposition of Process Payment" width="100%">
 
 This zooms into just one Level 0 process: 5.0 Process Payment.  
 It splits into four smaller steps: 5.1 Validate Payment Details, 5.2 Send Payment Request, 5.3 Confirm Payment and 5.4 Record Payment & Issue Receipt.  
@@ -115,8 +115,16 @@ CloudMS-System-Analysis/
 ├── README.md
 ├── diagrams/
 │   └── CloudMS_UML_DFD_Diagrams.drawio
-├── images/                  (PNG exports; placeholders used until added)
-│   └── .gitkeep
+├── images/
+│   ├── activity-billing-payment.png
+│   ├── activity-registration.png
+│   ├── activity-service-request.png
+│   ├── activity-support-ticket.png
+│   ├── class-diagram.png
+│   ├── dfd-context.png
+│   ├── dfd-level-0.png
+│   ├── dfd-level-1.png
+│   └── use-case.png
 ├── slides/
 │   └── CloudMS_UML_DFD_Slides.pptx
 ├── dashboard/               (coming soon)
