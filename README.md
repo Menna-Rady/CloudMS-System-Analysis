@@ -1,6 +1,6 @@
 # ☁️ Cloud Services Management System (CloudMS)
 
-CloudMS is a simple model of a platform where a customer can register, browse cloud services, request a service, manage a subscription, pay invoices and open support tickets. This repository holds the system analysis and design work — the UML and data flow diagrams — plus a short slide deck that explains each diagram in plain English.
+CloudMS is a simple model of a platform where a customer can register, browse cloud services, request a service, manage a subscription, pay invoices and open support tickets. This repository holds the system analysis and design work — the UML and data flow diagrams.
 
 ## ✅ Project Status
 
@@ -113,8 +113,6 @@ CloudMS-System-Analysis/
 │   ├── 07-dfd-context.png
 │   ├── 08-dfd-level-0.png
 │   └── 09-dfd-level-1.png
-├── slides/
-│   └── CloudMS_UML_DFD_Slides.pptx
 ├── dashboard/               (coming soon)
 │   └── README.md
 ├── sql/                     (coming soon)
@@ -133,7 +131,3 @@ CloudMS-System-Analysis/
 ## Want more details? 📎
 
 The full project documentation is here: [Nimbus_Core_SAD_Project.pdf](Nimbus_Core_SAD_Project.pdf).
-
-The full beginner-friendly slide deck is here: [CloudMS_UML_DFD_Slides.pptx](slides/CloudMS_UML_DFD_Slides.pptx).
-
-> **Google Slides link:** `PASTE_YOUR_GOOGLE_SLIDES_LINK_HERE` — fill this in later.
