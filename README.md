@@ -14,7 +14,7 @@ CloudMS is a simple model of a platform where a customer can register, browse cl
 
 ## 🗺️ Diagrams at a glance
 
-> 🖼️ **About these images:** All nine pictures below are rendered from the nine diagram pages in `Nimbus_Core_SAD_Project.pdf`, which is generated from `diagrams/CloudMS_UML_DFD_Diagrams.drawio`. No redrawing, simplifying or AI-generated graphics were used.
+> 🖼️ **About these images:** All nine pictures below are exported from the nine diagram pages in `CloudMS_UML_DFD_Diagrams.drawio`, the same source used for the diagram pages in `Nimbus_Core_SAD_Project.pdf`. No redrawing, simplifying or AI-generated graphics were used.
 
 ### 1. Use Case Diagram
 
@@ -66,7 +66,7 @@ Invalid data is corrected by the customer, and a pending account that is not ver
 Each box is a class: the name is on top, attributes are in the middle and methods are at the bottom.  
 Customer, SupportEngineer, Administrator, BillingOfficer and Manager inherit from the abstract User class, while CardPayment and BankTransfer inherit from the abstract Payment class and add actions such as `authorize()` and `confirmTransfer()`.  
 Labelled lines show links and multiplicities, such as a Customer submitting many ServiceRequests or an Invoice being settled by Payments.  
-Filled diamonds mark composition (UsageRecord in Subscription, InvoiceLine in Invoice, TicketComment in SupportTicket and ServicePlan in CloudService), while the hollow diamond is aggregation: ServiceCatalog lists CloudService, whose services and plans can outlive that catalog.  
+Filled diamonds mark composition (UsageRecord in Subscription, InvoiceLine in Invoice and TicketComment in SupportTicket), while hollow diamonds mark aggregation: ServiceCatalog lists CloudService and CloudService offers ServicePlan, so services and plans can outlive the catalog or service that references them.  
 
 ### 7. DFD Context Diagram (Level -1)
 
@@ -101,8 +101,7 @@ Step 5.4 saves a Payment Record to D4 and sends the customer a Payment Receipt, 
 CloudMS-System-Analysis/
 ├── README.md
 ├── Nimbus_Core_SAD_Project.pdf
-├── diagrams/
-│   └── CloudMS_UML_DFD_Diagrams.drawio
+├── CloudMS_UML_DFD_Diagrams.drawio
 ├── images/
 │   ├── 01-use-case.png
 │   ├── 02-activity-service-request.png
@@ -130,4 +129,5 @@ CloudMS-System-Analysis/
 
 ## Want more details? 📎
 
-The full project documentation is here: [Nimbus_Core_SAD_Project.pdf](Nimbus_Core_SAD_Project.pdf).
+- **Full documentation (PDF):** [Nimbus_Core_SAD_Project.pdf](https://github.com/Menna-Rady/CloudMS-System-Analysis/blob/main/Nimbus_Core_SAD_Project.pdf)
+- **Editable source (draw.io):** [CloudMS_UML_DFD_Diagrams.drawio](https://github.com/Menna-Rady/CloudMS-System-Analysis/blob/main/CloudMS_UML_DFD_Diagrams.drawio)
